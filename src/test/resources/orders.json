@@ -1,0 +1,16 @@
+[
+  {
+    "order_id": 1,
+    "customer_id": 1,
+    "customer_name": "Russell Smith",
+    "loyalty_points": 5,
+    "order_items": [
+      {
+        "product_id": 10,
+        "product_name": "Portable Charger",
+        "product_category": "Electronics",
+        "unit_price": 49.99
+      }
+    ]
+  }
+]
